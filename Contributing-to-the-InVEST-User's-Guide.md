@@ -1,6 +1,6 @@
 The InVEST User's Guide is maintained in `RST` (reStructured Text) files that are rendered into the html pages seen here: http://releases.naturalcapitalproject.org/invest-userguide/latest/. This wiki explains the options for editing the User's Guide.
 
-Both of these options require you to be logged into your github account. Option A requires that you are already listed as a maintainer of the `natcap/invest.users-guide` repository. If you are not a maintainer of this repo, but would still like to contribute changes, we welcome that, and you must use Option B.
+Both of these options require you to be logged into your github account. Option A requires that you are a member of the NatCap Github organization. If you are not a member but would still like to contribute changes, we welcome that. You must use Option B.
 
 ## Option A: Directly edit `rst` files in this github repository
 If the changes you wish to make are fairly small and quick (e.g. fixing a typo, adding/removing a few sentences), this is probably the best option. This is *not* a good option if the changes are substantial, will take time to complete, involve things like embedded content, or math equations. 
