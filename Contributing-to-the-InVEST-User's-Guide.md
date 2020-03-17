@@ -1,6 +1,6 @@
 The InVEST User's Guide is maintained in `RST` (reStructured Text) files that are rendered into the html pages seen here: http://releases.naturalcapitalproject.org/invest-userguide/latest/. This wiki explains the options for editing the User's Guide.
 
-Both of these options require you to be logged into your github account. Option A requires that you are a member of the NatCap Github organization. If you are not a member but would still like to contribute changes, we welcome that. You must use Option B.
+Both of these options require you to be logged into your github account. Option A requires that you are a member of the NatCap Github organization (ask James or Rich if you would like to be added). If you are not a member but would still like to contribute changes, we welcome that. You must use Option B or C.
 
 ## Option A: Directly edit `rst` files in this github repository
 If the changes you wish to make are fairly small and quick (e.g. fixing a typo, adding/removing a few sentences), this is probably the best option. This is *not* a good option if the changes are substantial, will take time to complete, involve things like embedded content, or math equations. 
@@ -9,10 +9,11 @@ If the changes you wish to make are fairly small and quick (e.g. fixing a typo, 
 2. Once you are on a page such as https://github.com/natcap/invest.users-guide/blob/master/source/delineateit.rst, click the pencil icon to edit the file. 
 3. At this point you see the raw rst file, and can make your edits. Use the "Preview Changes" tab to view your changes before saving them. Note that not all of the rst content can be previewed here. But it's useful for previewing text and headings. If you are changing more complicated content, you should probably use Option B or C.
 4. If the changes look good, fill in the form at the bottom to "Commit Changes". If the changes were very minor, choose "commit directly to the master branch". If the changes are significant and you would like someone else to review them before they go live, choose "create a new branch and start a pull request" (although honestly you should probably be working with Option B in this case).
+5. Any changes committed directly to the master branch will trigger an automated build of User's Guide. Once complete, the new version will be live at http://releases.naturalcapitalproject.org/invest-userguide/latest/. You may use the "Actions" tab at the top of this github page to view the status of the build.
 
 
-## Option B: Fork this repository and then directly edit `rst` files in your own github repository
-If your edits are more substantial, such that you might want more than one sitting to complete them, and/or want to save your progress incrementally along the way, then this is a good option. 
+## Option B: Fork this repository and edit `rst` files on your forked github repository
+If your edits are more substantial such that you might want more than one sitting to complete them, and/or want to save your progress incrementally along the way, then this is a good option. 
 
 1. Go to https://github.com/natcap/invest.users-guide and click the "Fork" button at the top-right. This will create a copy of the repository at github.com/"your username"/invest.users-guide.
 2. Go to your fork of the User's Guide and edit `rst` files in the same manner described under Option A. Make as many incremental commits as you wish along the way in order to save the changes.
@@ -23,3 +24,13 @@ If your edits are more substantial, such that you might want more than one sitti
 7. When it's ready, comment on the pull request that you have reviewed the HTML, and it looks good. Then a maintainer of the natcap/invest-users-guide repository will merge your pull request. 
 
 ## Option C: Clone this repository (or your own fork) and make changes locally
+
+
+## Extra: Guidance on reStructuredText syntax.
+Here's a cheatsheet to help with commonly used formatting: 
+
+https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst
+
+And here's an online tool for generating the rst for tables. It's even possible to import a CSV using this tool. Be sure to choose the `reSturcturedText` tab, there are ton of other formats available here. 
+
+https://truben.no/table/
