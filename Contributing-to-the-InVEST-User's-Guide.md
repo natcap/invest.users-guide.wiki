@@ -3,6 +3,7 @@ The InVEST User's Guide is maintained in `RST` (reStructured Text) files that ar
 Both of these options require you to be logged into your github account. Option A requires that you are a member of the NatCap Github organization (ask James or Rich if you would like to be added). If you are not a member but would still like to contribute changes, we welcome that. You must use Option B or C.
 
 ## Option A: Directly edit `rst` files in this github repository
+
 If the changes you wish to make are fairly small and quick (e.g. fixing a typo, adding/removing a few sentences), this is probably the best option. This is *not* a good option if the changes are substantial, will take time to complete, involve things like embedded content, or math equations. 
 
 1. Go to https://github.com/natcap/invest.users-guide/tree/master/source and click on the `rst` file you wish to edit.
@@ -34,3 +35,7 @@ https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst
 And here's an online tool for generating the rst for tables. It's even possible to import a CSV using this tool. Be sure to choose the `reSturcturedText` tab, there are ton of other formats available here. 
 
 https://truben.no/table/
+
+Note that the User's Guide is built with [Sphinx](https://www.sphinx-doc.org/en/master/index.html), and so there are a number of non-standard RST "directives" that are also present in the User's Guide but are not part of the official ReStructuredText language.
+
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html
