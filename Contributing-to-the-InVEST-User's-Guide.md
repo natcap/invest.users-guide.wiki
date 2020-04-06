@@ -25,7 +25,7 @@ If your edits are more substantial such that you might want more than one sittin
 7. When it's ready, comment on the pull request that you have reviewed the HTML, and it looks good. Then a maintainer of the natcap/invest-users-guide repository will merge your pull request. 
 
 ## Option C: Clone this repository (or your own fork) and make changes locally
-*documentation coming soon*
+See this repository's `readme` file for notes on building the documentation locally, using sphinx and the Makefile, in order to review changes before pushing them back to github.
 
 ## Extra: Guidance on reStructuredText syntax.
 Here's a cheatsheet to help with commonly used formatting: 
