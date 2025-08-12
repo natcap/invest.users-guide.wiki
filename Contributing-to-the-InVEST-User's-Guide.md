@@ -6,8 +6,8 @@ Option A requires that you are a member of the NatCap Github organization. If yo
 
 If the changes you wish to make are very small and quick (e.g. fixing a typo, adding/removing a few sentences), this is an acceptable option. This is *not* a good option if the changes are substantial, will take time to complete, involve things like embedded content, or math equations. See Options B & C.
 
-1. Go to https://github.com/natcap/invest.users-guide/tree/master/source and click on the `rst` file you wish to edit.
-2. Once you are on a page such as https://github.com/natcap/invest.users-guide/blob/master/source/delineateit.rst, click the pencil icon to edit the file. 
+1. Go to https://github.com/natcap/invest.users-guide/tree/main/source and click on the `rst` file you wish to edit.
+2. Once you are on a page such as https://github.com/natcap/invest.users-guide/blob/main/source/delineateit.rst, click the pencil icon to edit the file. 
 3. At this point you see the raw rst file, and can make your edits. Use the "Preview Changes" tab to view your changes before saving them. Note that not all of the rst content can be previewed here. But it's useful for previewing text and headings. If you are changing more complicated content, you should probably use Option B or C.
 4. If the changes look good, fill in the form at the bottom to "Commit Changes". If the changes were very minor, you may choose "commit directly to the main branch". If the changes are significant and you would like someone else to review them before they go live, choose "create a new branch and start a pull request" (although honestly you should probably be working with Option B or C in this case).
 5. Any changes committed directly to the `main` branch will trigger an automated build of the User's Guide. Once complete, the new version will be live at http://releases.naturalcapitalproject.org/invest-userguide/latest/. You may use the "Actions" tab at the top of this github page to view the status of the build.
