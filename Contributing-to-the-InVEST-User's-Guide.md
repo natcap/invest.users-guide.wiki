@@ -3,15 +3,17 @@ The InVEST User's Guide is maintained in `RST` (reStructured Text) files that ar
 Option C requires that you are a member of the NatCap Github organization. If you are not a member but would still like to contribute changes, we welcome that. You must use Option A or B.
 
 ## Option A: Clone a fork of this repository and make changes locally
+If your edits are substantial such that you might want more than one sitting to complete them, and/or want to save your progress incrementally along the way, then this is a good option. 
+
 See this repository's `readme` file for notes on building the documentation locally in order to review changes before pushing them back to github. If you are a member of NatCap, you may also choose to setup your fork to run GitHub Actions workflows that will build and deploy a dev build of the User's Guide that you may preview. See more details under Option B. After making your changes, open a Pull Request back to the `natcap/invest.users-guide` repository.
 
 ## Option B: Fork this repository and edit `rst` files on your forked github repository
-If your edits are more substantial such that you might want more than one sitting to complete them, and/or want to save your progress incrementally along the way, then this is a good option. 
+If your edits are substantial such that you might want more than one sitting to complete them, and/or want to save your progress incrementally along the way, then this is a good option. 
 
 1. Go to https://github.com/natcap/invest.users-guide and click the "Fork" button at the top-right. This will create a copy of the repository at github.com/"your username"/invest.users-guide.
 2. Go to your fork of the User's Guide and edit `rst` files in the same manner described under Option C. Make as many incremental commits as you wish along the way in order to save the changes.
 3. If you have setup your fork to do so, each commit you make will trigger a GitHub Actions workflow that builds a development build of the User's Guide. This is a convenient way to preview your changes before they go live. Find the URL of this "dev build" in the "sw-invest-ug" Slack channel. Ask Dave about how to get these workflows setup.
-3. When all your changes are finished, find the "New Pull Request" button near the top of github.com/"your username"/invest.users-guide.  "base repository" should be `natcap/invest.users-guide` and "head repository" should be `<your username>/invest.users-guide.
+3. When all your changes are finished, find the "New Pull Request" button near the top of github.com/<your username>/invest.users-guide.  "base repository" should be `natcap/invest.users-guide` and "head repository" should be `<your username>/invest.users-guide.
 4. Write a note and click the green pull request button. Use the right-hand sidebar to request a maintainer of the natcap/invest-users-guide repository to review and merge your pull request. 
 
 ## Option C: Directly edit `rst` files in this github repository
