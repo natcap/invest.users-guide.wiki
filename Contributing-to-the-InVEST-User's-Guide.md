@@ -15,7 +15,7 @@ If your edits are substantial such that you might want more than one sitting to 
 3. Go back to the "<>Code" tab of your repo, make sure to select your new branch from the dropdown menu near the top of the page.
 4. Now edit `rst` files in the same manner described under Option C. Make as many incremental commits as you wish along the way in order to save the changes.
 5. If you have setup your fork to do so, each commit you make will trigger a GitHub Actions workflow that builds a development build of the User's Guide. This is a convenient way to preview your changes before they go live. Find the URL of this "dev build" in the "sw-invest-ug" Slack channel. Ask Dave about how to get these workflows setup.
-6. When all your changes are finished, find the "New Pull Request" button near the top of github.com/<your username>/invest.users-guide.  "base repository" should be `natcap/invest.users-guide` and "head repository" should be `<your username>/invest.users-guide.
+6. When all your changes are finished, find the "New Pull Request" button near the top of `https://github.com/<your username>/invest.users-guide`.  "base repository" should be `natcap/invest.users-guide` and "head repository" should be `<your username>/invest.users-guide`.
 7. Write a note and click the green pull request button. Use the right-hand sidebar to request a maintainer of the natcap/invest-users-guide repository to review and merge your pull request. 
 
 ## Option C: Directly edit `rst` files in this github repository
